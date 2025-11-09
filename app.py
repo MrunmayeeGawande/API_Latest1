@@ -25,6 +25,7 @@ def get_stock_data(symbol: str):
 st.title("Stock Market Project")
 st.subheader("by Utkarsh Gaikwad")
 
+
 # Take a company name as input from user
 company = st.text_input("Enter the company name : ")
 
